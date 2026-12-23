@@ -2,7 +2,7 @@ PRIVACY-es.md → [English](https://ericrogerstechnology.com/ClockRings/PRIVACY.
 
 # Clock Rings — Política de privacidad
 
-**Última actualización: 11 de junio de 2026**
+**Última actualización: 23 de diciembre de 2026**
 
 Clock Rings es una app independiente creada para trabajadores por turnos y del servicio
 postal. Esta política explica qué hace y qué no hace la app con tu información. En resumen:
@@ -31,7 +31,7 @@ La sincronización de iCloud usa **tu** cuenta de Apple y la infraestructura de 
 por la [Política de privacidad de Apple](https://www.apple.com/legal/privacy/). El
 desarrollador no tiene acceso a tus datos de iCloud.
 
-## Ubicación (solo para el tiempo)
+## Ubicación (el tiempo y el recordatorio opcional de punch en el trabajo)
 
 Si activas la función opcional de El tiempo, Clock Rings solicita acceso a la ubicación
 **«Mientras se usa»** para mostrar las condiciones locales en la vista del reloj. Tus
@@ -40,16 +40,21 @@ solicitar el tiempo actual. La ubicación redondeada se envía al proveedor del 
 obtener el pronóstico y **no se almacena, no se vincula a tu identidad y nunca se usa para
 publicidad ni rastreo.**
 
-Proveedores del tiempo:
+Proveedor del tiempo:
 
-- **Open‑Meteo** (`open-meteo.com`) — el proveedor predeterminado. La solicitud contiene solo
-  la latitud/longitud redondeada. Consulta los términos/privacidad de Open‑Meteo en
+- **Open‑Meteo** (`open-meteo.com`) — el único proveedor. La solicitud contiene solo la
+  latitud/longitud redondeada. Consulta los términos/privacidad de Open‑Meteo en
   [open-meteo.com](https://open-meteo.com/).
-- **Apple Weather (WeatherKit)** — se usa solo si cambias a él; se rige por la política de
-  privacidad de Apple.
 
-Si nunca activas El tiempo, la app no solicita tu ubicación y ningún dato de ubicación sale
-de tu dispositivo.
+**Recordatorio de punch en el trabajo** está desactivado a menos que lo actives. Cuando tocas
+el botón para guardar tu lugar de trabajo, la app lee tu ubicación una vez y guarda ese lugar
+**solo en tu dispositivo**. Tu iPhone detecta cuándo llegas o te vas y muestra el aviso. El
+lugar no se sincroniza, la app no lo incluye en sus copias de seguridad y nunca se envía a
+nadie, y Clock Rings no registra a dónde vas. Puedes borrarlo en cualquier momento con
+Olvidar esta ubicación.
+
+Si no usas ninguna de las dos funciones, la app no solicita tu ubicación y ningún dato de
+ubicación sale de tu dispositivo.
 
 ## Conexiones de red que hace la app
 
@@ -57,7 +62,7 @@ Clock Rings se conecta únicamente con:
 
 1. **Apple iCloud** — para sincronizar tus propios datos entre tus dispositivos (tu cuenta
    de Apple).
-2. **Open‑Meteo** *(o Apple WeatherKit)* — para obtener el tiempo, solo si lo activas (solo
+2. **Open‑Meteo** — para obtener el tiempo, solo si lo activas (solo
    ubicación redondeada, como se indica arriba).
 3. **Apple (`apple.com`)** — una comprobación ligera para verificar la hora exacta del reloj.
    No se envía ningún dato personal.
