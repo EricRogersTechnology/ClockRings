@@ -54,4 +54,4 @@ just a thank-you that supports development.
 
 ---
 
-© 2026 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)
+© 2027 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)

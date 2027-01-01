@@ -56,4 +56,4 @@ desbloquean nada: solo un agradecimiento que apoya el desarrollo.
 
 ---
 
-© 2026 Eric Rogers Technology · [Política de privacidad](PRIVACY-es.html)
+© 2027 Eric Rogers Technology · [Política de privacidad](PRIVACY-es.html)
